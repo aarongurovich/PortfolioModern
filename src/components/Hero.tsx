@@ -13,7 +13,7 @@ const Hero = () => {
           </h1>
           <div className="w-16 h-px bg-gray-900 mx-auto mb-6"></div>
           <p className="text-xl md:text-2xl text-gray-600 font-light tracking-wide">
-            Data Engineer
+            AI Engineer
           </p>
         </div>
 
@@ -48,7 +48,7 @@ const Hero = () => {
           </a>
 
           <a
-            href="/AaronGurovichGraduate.pdf"
+            href="/Aaron_Gurovich_Resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="View Resume"
