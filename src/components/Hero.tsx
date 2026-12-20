@@ -48,7 +48,7 @@ const Hero = () => {
           </a>
 
           <a
-            href="/Aaron_Gurovich_Resume.pdf"
+            href="/Aaron_Gurovich_Resume.pdf?v=2026-12-20"
             target="_blank"
             rel="noopener noreferrer"
             aria-label="View Resume"
